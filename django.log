@@ -1,0 +1,681 @@
+INFO 2025-09-29 23:09:56,004 apps 19192 17796 Diagram app is ready
+INFO 2025-09-29 23:10:04,245 apps 19192 17796 Shutting down async task manager...
+INFO 2025-09-29 23:10:04,254 async_manager 19192 17796 Shutting down AsyncTaskManager
+INFO 2025-09-29 23:10:23,564 apps 11384 12456 Diagram app is ready
+INFO 2025-09-29 23:10:31,359 async_manager 11384 12456 Submitted async task test_task_011d71ce-6aa2-41c1-8570-e3f90218de5e to executor
+INFO 2025-09-29 23:10:31,360 async_manager 11384 16584 Starting async task test_task_011d71ce-6aa2-41c1-8570-e3f90218de5e in thread diagram_gen_0
+INFO 2025-09-29 23:10:33,374 async_manager 11384 16584 Completed async task test_task_011d71ce-6aa2-41c1-8570-e3f90218de5e
+INFO 2025-09-29 23:10:35,246 apps 11384 12456 Shutting down async task manager...
+INFO 2025-09-29 23:10:35,267 async_manager 11384 12456 Shutting down AsyncTaskManager
+INFO 2025-09-29 23:12:23,451 apps 10712 12572 Diagram app is ready
+INFO 2025-09-29 23:12:24,673 apps 18492 7136 Diagram app is ready
+INFO 2025-09-29 23:12:54,504 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:12:56,104 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:12:57,374 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:12:58,601 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:13:15,915 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:13:17,530 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:13:19,257 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:13:20,801 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:13:51,466 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:13:53,290 views 18492 2804 Created diagram post c8326c8b-dde8-4197-9e83-99847d8e75b7 for user testuser
+INFO 2025-09-29 23:13:53,291 async_manager 18492 2804 Submitted async task diagram_gen_c8326c8b-dde8-4197-9e83-99847d8e75b7 to executor
+INFO 2025-09-29 23:13:53,292 views 18492 2804 Started background generation task diagram_gen_c8326c8b-dde8-4197-9e83-99847d8e75b7 for diagram c8326c8b-dde8-4197-9e83-99847d8e75b7
+INFO 2025-09-29 23:13:53,295 async_manager 18492 6568 Starting async task diagram_gen_c8326c8b-dde8-4197-9e83-99847d8e75b7 in thread diagram_gen_0
+INFO 2025-09-29 23:13:55,628 views 18492 6568 Starting generation for diagram c8326c8b-dde8-4197-9e83-99847d8e75b7
+INFO 2025-09-29 23:13:55,647 error_handling 18492 6568 Starting diagram generation
+INFO 2025-09-29 23:13:55,650 error_handling 18492 6568 Successfully completed diagram generation
+INFO 2025-09-29 23:14:07,401 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:14:14,002 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:14:16,090 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:14:31,754 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:14:34,717 async_manager 18492 6568 Completed async task diagram_gen_c8326c8b-dde8-4197-9e83-99847d8e75b7
+INFO 2025-09-29 23:14:35,019 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:14:36,585 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:14:38,850 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:16:28,171 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:16:34,014 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:16:36,581 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:16:38,269 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:17:04,455 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:17:06,078 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:17:08,432 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:17:11,001 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:18:36,956 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:18:40,516 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:18:42,823 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:18:44,954 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:18:49,277 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:18:51,669 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:18:53,367 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:18:59,517 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:19:03,033 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:19:04,671 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:19:06,216 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:20:00,888 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:20:03,118 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:20:05,786 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:20:07,328 error_handling 18492 2804 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:22:17,928 error_handling 18492 14920 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:22:20,736 error_handling 18492 14920 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:22:24,158 error_handling 18492 14920 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:22:25,845 error_handling 18492 14920 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:24:57,651 error_handling 18492 9752 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:25:00,302 error_handling 18492 9752 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:25:01,748 error_handling 18492 9752 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:25:02,925 error_handling 18492 9752 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:25:03,880 error_handling 18492 9752 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:25:04,919 error_handling 18492 9752 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:25:31,842 error_handling 18492 9752 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:25:43,041 error_handling 18492 9752 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:25:49,397 error_handling 18492 9752 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:25:51,062 error_handling 18492 9752 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:25:52,104 error_handling 18492 9752 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:29:51,773 apps 18492 7136 Shutting down async task manager...
+INFO 2025-09-29 23:29:51,775 async_manager 18492 7136 Shutting down AsyncTaskManager
+INFO 2025-09-29 23:29:58,870 apps 12576 8444 Diagram app is ready
+INFO 2025-09-29 23:30:27,034 apps 12576 8444 Shutting down async task manager...
+INFO 2025-09-29 23:30:27,034 async_manager 12576 8444 Shutting down AsyncTaskManager
+INFO 2025-09-29 23:30:29,390 apps 17956 16508 Diagram app is ready
+INFO 2025-09-29 23:30:39,658 apps 17956 16508 Shutting down async task manager...
+INFO 2025-09-29 23:30:39,658 async_manager 17956 16508 Shutting down AsyncTaskManager
+INFO 2025-09-29 23:30:41,658 apps 8396 12432 Diagram app is ready
+INFO 2025-09-29 23:31:19,537 error_handling 8396 7112 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:31:19,619 langchain_service 8396 7112 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:31:19,621 langchain_service 8396 7112 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:31:23,381 error_handling 8396 10892 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:31:23,432 langchain_service 8396 10892 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:31:23,438 langchain_service 8396 10892 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:31:24,300 error_handling 8396 10892 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:31:24,305 langchain_service 8396 10892 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:31:24,306 langchain_service 8396 10892 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:31:25,256 error_handling 8396 10892 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:31:25,265 langchain_service 8396 10892 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:31:25,268 langchain_service 8396 10892 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:31:26,123 error_handling 8396 10892 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:31:26,139 langchain_service 8396 10892 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:31:26,142 langchain_service 8396 10892 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:31:58,819 error_handling 8396 10892 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:31:58,834 langchain_service 8396 10892 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:31:58,837 langchain_service 8396 10892 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:32:00,321 error_handling 8396 10892 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:32:00,439 langchain_service 8396 10892 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:32:00,521 langchain_service 8396 10892 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:32:02,002 error_handling 8396 10892 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:32:02,044 langchain_service 8396 10892 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:32:02,101 langchain_service 8396 10892 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:32:03,520 error_handling 8396 10892 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:32:03,541 langchain_service 8396 10892 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:32:03,548 langchain_service 8396 10892 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:32:24,261 apps 8396 12432 Shutting down async task manager...
+INFO 2025-09-29 23:32:24,262 async_manager 8396 12432 Shutting down AsyncTaskManager
+INFO 2025-09-29 23:32:26,217 apps 18440 9396 Diagram app is ready
+INFO 2025-09-29 23:35:40,937 error_handling 18440 16580 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:35:40,943 error_handling 18440 17204 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:35:41,295 langchain_service 18440 16580 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:35:41,401 langchain_service 18440 17204 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:35:41,990 langchain_service 18440 16580 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:35:42,361 langchain_service 18440 17204 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:35:44,292 error_handling 18440 16580 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:35:44,718 langchain_service 18440 16580 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:35:44,906 langchain_service 18440 16580 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:35:46,406 error_handling 18440 16580 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:35:46,411 langchain_service 18440 16580 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:35:46,421 langchain_service 18440 16580 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:37:43,559 error_handling 18440 16580 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:37:43,689 langchain_service 18440 16580 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:37:44,021 langchain_service 18440 16580 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:37:45,528 error_handling 18440 16580 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:37:45,699 langchain_service 18440 16580 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:37:45,921 langchain_service 18440 16580 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:37:47,389 error_handling 18440 16580 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:37:47,667 langchain_service 18440 16580 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:37:47,738 langchain_service 18440 16580 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:37:48,965 error_handling 18440 16580 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:37:49,287 langchain_service 18440 16580 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:37:49,535 langchain_service 18440 16580 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:42:05,642 error_handling 18440 4660 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:42:05,905 langchain_service 18440 4660 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:42:06,108 langchain_service 18440 4660 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:42:09,343 error_handling 18440 4660 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:42:09,393 error_handling 18440 13512 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:42:09,400 langchain_service 18440 4660 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:42:09,442 langchain_service 18440 13512 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:42:09,458 langchain_service 18440 4660 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:42:09,462 langchain_service 18440 13512 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:42:10,601 error_handling 18440 4660 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:42:10,621 langchain_service 18440 4660 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:42:10,625 langchain_service 18440 4660 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:44:25,617 error_handling 18440 12524 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:44:25,629 langchain_service 18440 12524 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:44:25,633 langchain_service 18440 12524 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:44:26,808 error_handling 18440 12524 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:44:26,815 langchain_service 18440 12524 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:44:26,816 langchain_service 18440 12524 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:44:27,986 error_handling 18440 12524 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:44:28,003 langchain_service 18440 12524 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:44:28,036 langchain_service 18440 12524 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:44:29,202 error_handling 18440 12524 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:44:29,213 langchain_service 18440 12524 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:44:29,216 langchain_service 18440 12524 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:45:52,116 error_handling 18440 12524 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:45:52,142 langchain_service 18440 12524 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:45:52,147 langchain_service 18440 12524 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:45:53,540 error_handling 18440 12524 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:45:53,551 langchain_service 18440 12524 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:45:53,563 langchain_service 18440 12524 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:45:54,580 error_handling 18440 12524 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:45:54,598 langchain_service 18440 12524 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:45:54,600 langchain_service 18440 12524 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:45:55,480 error_handling 18440 12524 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:45:55,497 langchain_service 18440 12524 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:45:55,500 langchain_service 18440 12524 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:45:56,357 error_handling 18440 12524 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:45:56,361 langchain_service 18440 12524 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:45:56,368 langchain_service 18440 12524 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-29 23:45:57,230 error_handling 18440 12524 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-29 23:45:57,241 langchain_service 18440 12524 SUCCESS: Gemini API configured successfully
+INFO 2025-09-29 23:45:57,242 langchain_service 18440 12524 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:11:54,811 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:11:56,180 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:11:56,181 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:12:00,226 views 18440 10964 Created diagram post 3851e0ea-58a9-4aec-b706-12d449bd3234 for user testuser
+INFO 2025-09-30 00:12:00,364 async_manager 18440 10964 Submitted async task diagram_gen_3851e0ea-58a9-4aec-b706-12d449bd3234 to executor
+INFO 2025-09-30 00:12:00,367 async_manager 18440 16980 Starting async task diagram_gen_3851e0ea-58a9-4aec-b706-12d449bd3234 in thread diagram_gen_0
+INFO 2025-09-30 00:12:00,368 views 18440 10964 Started background generation task diagram_gen_3851e0ea-58a9-4aec-b706-12d449bd3234 for diagram 3851e0ea-58a9-4aec-b706-12d449bd3234
+INFO 2025-09-30 00:12:02,922 views 18440 16980 Starting generation for diagram 3851e0ea-58a9-4aec-b706-12d449bd3234
+INFO 2025-09-30 00:12:02,928 error_handling 18440 16980 Starting diagram generation
+INFO 2025-09-30 00:12:02,930 error_handling 18440 16980 Successfully completed diagram generation
+INFO 2025-09-30 00:13:00,367 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:13:00,396 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:13:00,398 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:13:06,248 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:13:06,276 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:13:06,850 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:13:08,009 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:13:08,013 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:13:08,015 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+ERROR 2025-09-30 00:13:44,623 langchain_service 18440 16980 ERROR: Error generating diagram 3851e0ea-58a9-4aec-b706-12d449bd3234: Script execution failed: Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\tmpelex6tan\run_diagram.py", line 6, in <module>
+    from diagrams.aws.integration import SQS, SNS, EventBridge
+ImportError: cannot import name 'EventBridge' from 'diagrams.aws.integration' (C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\diagrams\aws\integration.py). Did you mean: 'Eventbridge'?
+ERROR 2025-09-30 00:13:45,121 views 18440 16980 ERROR: Diagram generation failed for diagram 3851e0ea-58a9-4aec-b706-12d449bd3234: Script execution failed: Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\tmpelex6tan\run_diagram.py", line 6, in <module>
+    from diagrams.aws.integration import SQS, SNS, EventBridge
+ImportError: cannot import name 'EventBridge' from 'diagrams.aws.integration' (C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\diagrams\aws\integration.py). Did you mean: 'Eventbridge'?
+INFO 2025-09-30 00:13:45,321 async_manager 18440 16980 Completed async task diagram_gen_3851e0ea-58a9-4aec-b706-12d449bd3234
+INFO 2025-09-30 00:13:51,085 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:13:51,173 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:13:51,658 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:13:53,552 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:13:54,730 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:13:55,391 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:13:57,158 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:13:57,250 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:13:57,271 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:13:58,444 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:13:58,471 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:13:58,482 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:14:15,501 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:14:15,512 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:14:15,516 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:14:16,694 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:14:16,941 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:14:17,089 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:14:18,423 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:14:18,673 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:14:18,688 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:14:19,850 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:14:19,857 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:14:19,858 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:16:00,540 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:16:00,574 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:16:00,637 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:16:01,805 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:16:01,904 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:16:01,935 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:16:05,722 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:16:05,729 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:16:05,740 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:16:06,928 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:16:06,936 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:16:06,938 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:16:35,361 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:16:35,378 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:16:35,417 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:16:36,566 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:16:36,585 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:16:36,586 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:16:37,748 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:16:37,766 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:16:37,786 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:16:38,926 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:16:38,933 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:16:38,935 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:17:11,130 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:17:11,143 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:17:11,148 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:17:14,906 views 18440 10964 Created diagram post 5cd80c20-bf09-4fc0-90c1-14c222383fed for user testuser
+INFO 2025-09-30 00:17:14,907 async_manager 18440 10964 Submitted async task diagram_gen_5cd80c20-bf09-4fc0-90c1-14c222383fed to executor
+INFO 2025-09-30 00:17:14,908 views 18440 10964 Started background generation task diagram_gen_5cd80c20-bf09-4fc0-90c1-14c222383fed for diagram 5cd80c20-bf09-4fc0-90c1-14c222383fed
+INFO 2025-09-30 00:17:14,910 async_manager 18440 16980 Starting async task diagram_gen_5cd80c20-bf09-4fc0-90c1-14c222383fed in thread diagram_gen_0
+INFO 2025-09-30 00:17:15,217 views 18440 16980 Starting generation for diagram 5cd80c20-bf09-4fc0-90c1-14c222383fed
+INFO 2025-09-30 00:17:15,242 error_handling 18440 16980 Starting diagram generation
+INFO 2025-09-30 00:17:15,251 error_handling 18440 16980 Successfully completed diagram generation
+INFO 2025-09-30 00:18:36,872 langchain_service 18440 16980 SUCCESS: Image uploaded to Cloudinary: https://res.cloudinary.com/dsunolwla/image/upload/v1759171711/system-diagrams/system-diagrams/diagram_5cd80c20-bf09-4fc0-90c1-14c222383fed.png
+INFO 2025-09-30 00:18:36,916 langchain_service 18440 16980 SUCCESS: Diagram 5cd80c20-bf09-4fc0-90c1-14c222383fed generation completed successfully
+INFO 2025-09-30 00:18:37,790 views 18440 16980 SUCCESS: Successfully generated diagram for 5cd80c20-bf09-4fc0-90c1-14c222383fed
+INFO 2025-09-30 00:18:38,161 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:18:38,580 async_manager 18440 16980 Completed async task diagram_gen_5cd80c20-bf09-4fc0-90c1-14c222383fed
+INFO 2025-09-30 00:18:38,637 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:18:38,871 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:18:41,953 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:18:41,962 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:18:41,965 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:18:43,387 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:18:43,398 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:18:43,404 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:20:35,791 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:20:35,820 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:20:35,824 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:20:37,251 async_manager 18440 10964 Submitted async task diagram_edit_5cd80c20-bf09-4fc0-90c1-14c222383fed_1 to executor
+INFO 2025-09-30 00:20:37,252 views 18440 10964 Started background edit generation task diagram_edit_5cd80c20-bf09-4fc0-90c1-14c222383fed_1 for diagram 5cd80c20-bf09-4fc0-90c1-14c222383fed
+INFO 2025-09-30 00:20:37,253 async_manager 18440 16980 Starting async task diagram_edit_5cd80c20-bf09-4fc0-90c1-14c222383fed_1 in thread diagram_gen_0
+INFO 2025-09-30 00:20:37,536 views 18440 16980 Starting edit generation for diagram 5cd80c20-bf09-4fc0-90c1-14c222383fed
+INFO 2025-09-30 00:20:37,537 error_handling 18440 16980 Starting diagram generation
+INFO 2025-09-30 00:20:37,538 error_handling 18440 16980 Successfully completed diagram generation
+ERROR 2025-09-30 00:21:27,721 langchain_service 18440 16980 ERROR: Error generating diagram 5cd80c20-bf09-4fc0-90c1-14c222383fed: Script execution failed: Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\tmpvq1hhrr0\run_diagram.py", line 87, in <module>
+    user_auth_rbac_service << Cognito # Flow back for token validation
+    ~~~~~~~~~~~~~~~~~~~~~~~^^~~~~~~~~
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\diagrams\__init__.py", line 387, in __lshift__
+    return other.connect(self)
+           ^^^^^^^^^^^^^^^^^^^
+TypeError: Node.connect() missing 2 required positional arguments: 'node' and 'edge'
+ERROR 2025-09-30 00:21:28,008 views 18440 16980 ERROR: Error editing diagram for 5cd80c20-bf09-4fc0-90c1-14c222383fed: Script execution failed: Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\tmpvq1hhrr0\run_diagram.py", line 87, in <module>
+    user_auth_rbac_service << Cognito # Flow back for token validation
+    ~~~~~~~~~~~~~~~~~~~~~~~^^~~~~~~~~
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\diagrams\__init__.py", line 387, in __lshift__
+    return other.connect(self)
+           ^^^^^^^^^^^^^^^^^^^
+TypeError: Node.connect() missing 2 required positional arguments: 'node' and 'edge'
+INFO 2025-09-30 00:21:28,009 async_manager 18440 16980 Completed async task diagram_edit_5cd80c20-bf09-4fc0-90c1-14c222383fed_1
+INFO 2025-09-30 00:21:42,524 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:21:42,531 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:21:42,532 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:21:44,059 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:21:44,211 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:21:44,273 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:21:45,795 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:21:45,823 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:21:45,840 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:21:47,290 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:21:47,307 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:21:47,312 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:22:51,809 error_handling 18440 10964 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:22:51,816 langchain_service 18440 10964 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:22:51,817 langchain_service 18440 10964 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:45:06,812 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:45:07,101 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:45:07,395 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:45:07,769 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:45:07,774 error_handling 18440 15760 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:45:07,791 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:45:07,798 error_handling 18440 14060 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:45:07,816 langchain_service 18440 15760 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:45:07,820 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:45:07,837 langchain_service 18440 14060 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:45:07,912 langchain_service 18440 15760 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:45:07,938 langchain_service 18440 14060 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:45:08,001 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:45:08,091 error_handling 18440 17116 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:45:08,093 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:45:08,220 langchain_service 18440 17116 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:45:08,243 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:45:08,270 langchain_service 18440 17116 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:45:28,896 error_handling 18440 15760 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:45:28,910 langchain_service 18440 15760 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:45:28,914 langchain_service 18440 15760 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:14,833 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:14,835 error_handling 18440 17116 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:14,842 error_handling 18440 15760 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:14,843 error_handling 18440 14060 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:14,846 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:14,885 langchain_service 18440 17116 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:14,902 langchain_service 18440 15760 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:14,910 langchain_service 18440 14060 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:14,919 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:14,952 langchain_service 18440 17116 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:14,966 langchain_service 18440 15760 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:15,002 langchain_service 18440 14060 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:33,183 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:33,184 error_handling 18440 14060 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:33,191 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:33,193 langchain_service 18440 14060 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:33,196 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:33,198 langchain_service 18440 14060 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:34,598 error_handling 18440 17116 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:34,618 langchain_service 18440 17116 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:34,629 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:34,635 langchain_service 18440 17116 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:34,662 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:34,667 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:45,909 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:45,916 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:45,930 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:47,052 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:47,081 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:47,082 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:48,201 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:48,230 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:48,233 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:46:49,330 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:46:49,336 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:46:49,340 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:47:26,689 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:47:26,695 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:47:26,697 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:47:27,546 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:47:27,564 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:47:27,606 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:47:28,446 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:47:28,471 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:47:28,473 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:47:29,303 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:47:29,322 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:47:29,324 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:47:30,176 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:47:30,183 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:47:30,187 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:47:31,020 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:47:31,023 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:47:31,024 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:48:14,529 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:48:14,548 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:48:14,580 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+WARNING 2025-09-30 00:48:15,146 views 18440 5740 Validation error in diagram creation: ['Title must be at least 3 characters long']
+INFO 2025-09-30 00:48:32,303 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:48:32,388 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:48:32,401 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:48:34,047 views 18440 5740 Created diagram post 917b3410-a8f0-43c9-b632-cf9ec3a986ef for user testuser
+INFO 2025-09-30 00:48:34,048 async_manager 18440 5740 Submitted async task diagram_gen_917b3410-a8f0-43c9-b632-cf9ec3a986ef to executor
+INFO 2025-09-30 00:48:34,049 views 18440 5740 Started background generation task diagram_gen_917b3410-a8f0-43c9-b632-cf9ec3a986ef for diagram 917b3410-a8f0-43c9-b632-cf9ec3a986ef
+INFO 2025-09-30 00:48:34,051 async_manager 18440 16980 Starting async task diagram_gen_917b3410-a8f0-43c9-b632-cf9ec3a986ef in thread diagram_gen_0
+INFO 2025-09-30 00:48:34,400 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+ERROR 2025-09-30 00:48:34,404 views 18440 16980 Async generation failed for 917b3410-a8f0-43c9-b632-cf9ec3a986ef: connection already closed
+ERROR 2025-09-30 00:48:34,408 async_manager 18440 16980 Error in async task diagram_gen_917b3410-a8f0-43c9-b632-cf9ec3a986ef: connection already closed
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.OperationalError: SSL connection has been closed unexpectedly
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\asgiref\sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\views.py", line 136, in _generate_diagram_async
+    await update_status_generating()
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\asgiref\sync.py", line 439, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Roaming\uv\python\cpython-3.12.10-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\asgiref\sync.py", line 493, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\views.py", line 134, in update_status_generating
+    diagram_post.save()
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\models.py", line 60, in save
+    super().save(*args, **kwargs)
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 902, in save
+    self.save_base(
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 1008, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 1138, in _save_table
+    updated = self._do_update(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 1203, in _do_update
+    return filtered._update(values) > 0
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\query.py", line 1286, in _update
+    return query.get_compiler(self.db).execute_sql(ROW_COUNT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 2060, in execute_sql
+    row_count = super().execute_sql(result_type)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: SSL connection has been closed unexpectedly
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\base\base.py", line 298, in _cursor
+    return self._prepare_cursor(self.create_cursor(name))
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\postgresql\base.py", line 429, in create_cursor
+    cursor = self.connection.cursor()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.InterfaceError: connection already closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\asgiref\sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\views.py", line 122, in _async_diagram_generation
+    await self._generate_diagram_async(diagram_post)
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\views.py", line 174, in _generate_diagram_async
+    await self._handle_generation_error_async(diagram_post, "Diagram generation failed", str(e))
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\views.py", line 184, in _handle_generation_error_async
+    await update_error_status()
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\asgiref\sync.py", line 439, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Roaming\uv\python\cpython-3.12.10-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\asgiref\sync.py", line 491, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\views.py", line 182, in update_error_status
+    diagram_post.save()
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\models.py", line 60, in save
+    super().save(*args, **kwargs)
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 902, in save
+    self.save_base(
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 1008, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 1138, in _save_table
+    updated = self._do_update(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 1203, in _do_update
+    return filtered._update(values) > 0
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\query.py", line 1286, in _update
+    return query.get_compiler(self.db).execute_sql(ROW_COUNT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 2060, in execute_sql
+    row_count = super().execute_sql(result_type)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1621, in execute_sql
+    cursor = self.connection.cursor()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\base\base.py", line 320, in cursor
+    return self._cursor()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\base\base.py", line 297, in _cursor
+    with self.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\base\base.py", line 298, in _cursor
+    return self._prepare_cursor(self.create_cursor(name))
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\postgresql\base.py", line 429, in create_cursor
+    cursor = self.connection.cursor()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.InterfaceError: connection already closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\base\base.py", line 298, in _cursor
+    return self._prepare_cursor(self.create_cursor(name))
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\postgresql\base.py", line 429, in create_cursor
+    cursor = self.connection.cursor()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.InterfaceError: connection already closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\async_manager.py", line 35, in run_in_thread
+    result = loop.run_until_complete(async_func(*args, **kwargs))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Roaming\uv\python\cpython-3.12.10-windows-x86_64-none\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\views.py", line 125, in _async_diagram_generation
+    await self._handle_generation_error_async(diagram_post, "Async generation failed", str(e))
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\views.py", line 184, in _handle_generation_error_async
+    await update_error_status()
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\asgiref\sync.py", line 439, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Roaming\uv\python\cpython-3.12.10-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\asgiref\sync.py", line 491, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\views.py", line 182, in update_error_status
+    diagram_post.save()
+  File "C:\Users\HP\Desktop\Playing\python\sd\diagram\models.py", line 60, in save
+    super().save(*args, **kwargs)
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 902, in save
+    self.save_base(
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 1008, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 1138, in _save_table
+    updated = self._do_update(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\base.py", line 1203, in _do_update
+    return filtered._update(values) > 0
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\query.py", line 1286, in _update
+    return query.get_compiler(self.db).execute_sql(ROW_COUNT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 2060, in execute_sql
+    row_count = super().execute_sql(result_type)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1621, in execute_sql
+    cursor = self.connection.cursor()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\base\base.py", line 320, in cursor
+    return self._cursor()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\base\base.py", line 297, in _cursor
+    with self.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\base\base.py", line 298, in _cursor
+    return self._prepare_cursor(self.create_cursor(name))
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\Playing\python\sd\.venv\Lib\site-packages\django\db\backends\postgresql\base.py", line 429, in create_cursor
+    cursor = self.connection.cursor()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.InterfaceError: connection already closed
+INFO 2025-09-30 00:48:34,413 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:48:34,886 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:48:42,396 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:48:42,437 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:48:42,477 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:48:46,027 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:48:46,035 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:48:46,037 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:48:47,132 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:48:47,138 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:48:47,140 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:50:49,968 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:50:49,983 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:50:50,010 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:50:51,109 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:50:51,112 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:50:51,115 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:50:52,339 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:50:52,572 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:50:53,168 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:50:54,420 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:50:54,437 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:50:54,468 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:52:44,127 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:52:44,188 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:52:44,248 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:52:45,433 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:52:45,466 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:52:45,483 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:52:46,616 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:52:46,632 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:52:46,633 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:52:47,826 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:52:47,830 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:52:47,831 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:53:09,682 error_handling 18440 16472 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:53:09,719 langchain_service 18440 16472 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:53:09,793 langchain_service 18440 16472 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:53:12,762 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:53:12,771 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:53:12,776 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:53:13,899 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:53:13,907 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:53:13,910 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
+INFO 2025-09-30 00:53:15,028 error_handling 18440 5740 Environment variable GOOGLE_API_KEY is configured
+INFO 2025-09-30 00:53:15,032 langchain_service 18440 5740 SUCCESS: Gemini API configured successfully
+INFO 2025-09-30 00:53:15,035 langchain_service 18440 5740 SUCCESS: DiagramGenerationService initialized successfully
